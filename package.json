@@ -1,0 +1,24 @@
+{
+  "name": "smart-supermarket-supply-chain",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Smart supermarket and supply chain contract",
+  "scripts": {
+    "compile": "hardhat --config hardhat.config.cjs compile",
+    "test": "hardhat --config hardhat.config.cjs test",
+    "deploy:local": "hardhat --config hardhat.config.cjs run scripts/deploy.js",
+    "deploy:sepolia": "hardhat --config hardhat.config.cjs run scripts/deploy.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "2.0.0",
+    "@nomicfoundation/hardhat-ethers": "3.0.0",
+    "@openzeppelin/contracts": "^5.0.2",
+    "hardhat": "2.17.4",
+    "ethers": "^6.4.0",
+    "chai": "^4.3.0",
+    "classic-level": "npm:memory-level@1.0.0"
+  },
+  "overrides": {
+    "classic-level": "npm:memory-level@1.0.0"
+  }
+}
